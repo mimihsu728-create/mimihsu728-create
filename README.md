@@ -128,7 +128,6 @@
 ## 📌 Contact & Social
 
 - GitHub：[mimihsu728-create](https://github.com/mimihsu728-create)
-- Email：mimihsu728@gmail.com
 
 ---
 
